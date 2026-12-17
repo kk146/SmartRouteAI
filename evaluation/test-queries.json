@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "project": "SmartRoute AI",
+    "hackathon": "BharatGen Embeddathon — Techfest, IIT Bombay",
+    "targetModel": "BharatGen Param 2 Embedding (bharatgenai/Param2-Embedding-1.4B)",
+    "corpusSize": 14,
+    "description": "Multilingual evaluation query set testing Hindi, English, Tamil, cross-lingual retrieval, paraphrases of the same incident type, and unrelated negative queries."
+  },
+  "queries": [
+    {
+      "id": "q-01",
+      "type": "hindi_monolingual_and_crosslingual",
+      "language": "hi",
+      "languageName": "Hindi",
+      "query": "आगे सड़क पर बहुत जाम है",
+      "expectedIncidentIds": ["inc-001", "inc-002", "inc-003", "inc-009", "inc-011"],
+      "notes": "Hindi query for heavy traffic jam ahead; should match Hindi (inc-001), English (inc-002), Tamil (inc-003), Telugu (inc-009), and Kannada (inc-011) traffic congestion reports."
+    },
+    {
+      "id": "q-02",
+      "type": "english_paraphrase_and_crosslingual",
+      "language": "en",
+      "languageName": "English",
+      "query": "There is heavy traffic ahead because of road construction.",
+      "expectedIncidentIds": ["inc-001", "inc-002", "inc-003"],
+      "notes": "English road construction query; should retrieve English (inc-002), Hindi metro/flyover construction (inc-001), and Tamil roadwork congestion (inc-003)."
+    },
+    {
+      "id": "q-03",
+      "type": "tamil_crosslingual",
+      "language": "ta",
+      "languageName": "Tamil",
+      "query": "முன்னால் சாலைப் பணிகளால் போக்குவரத்து நெரிசல் உள்ளது",
+      "expectedIncidentIds": ["inc-003", "inc-001", "inc-002"],
+      "notes": "Tamil road construction congestion query; tests cross-lingual matching against Hindi (inc-001) and English (inc-002) reports as well as Tamil (inc-003)."
+    },
+    {
+      "id": "q-04",
+      "type": "crosslingual_accident_en_to_hi",
+      "language": "en",
+      "languageName": "English",
+      "query": "vehicle crash collision ambulance blocked lanes",
+      "expectedIncidentIds": ["inc-004", "inc-005"],
+      "notes": "English accident paraphrase; should match both English Chakala collision (inc-004) and Hindi WEH bus-bike accident (inc-005)."
+    },
+    {
+      "id": "q-05",
+      "type": "crosslingual_waterlogging_hi_to_mr_en_ta",
+      "language": "hi",
+      "languageName": "Hindi",
+      "query": "बारिश के कारण सड़क पर पानी भर गया है और गाड़ियां बंद पड़ रही हैं",
+      "expectedIncidentIds": ["inc-006", "inc-007", "inc-013"],
+      "notes": "Hindi waterlogging query; corpus has waterlogging reports in Marathi (inc-006), English (inc-007), and Tamil (inc-013) — pure cross-lingual retrieval with zero Hindi waterlogging records."
+    },
+    {
+      "id": "q-06",
+      "type": "crosslingual_public_event_en_to_bn_hi",
+      "language": "en",
+      "languageName": "English",
+      "query": "crowd gathering procession traffic diversion",
+      "expectedIncidentIds": ["inc-008", "inc-012"],
+      "notes": "English query for public events; corpus has Bengali procession (inc-008) and Hindi cultural festival (inc-012) — zero English public_event records."
+    },
+    {
+      "id": "q-07",
+      "type": "paraphrase_road_closure",
+      "language": "en",
+      "languageName": "English",
+      "query": "flyover shut for repair work vehicles rerouted to surface road",
+      "expectedIncidentIds": ["inc-010"],
+      "notes": "Paraphrase of JJ Flyover closure (inc-010) using different wording ('shut', 'rerouted' vs 'closed', 'diverted')."
+    },
+    {
+      "id": "q-08",
+      "type": "negative_unrelated",
+      "language": "en",
+      "languageName": "English",
+      "query": "best restaurant for south indian dosa and filter coffee",
+      "expectedIncidentIds": [],
+      "notes": "Unrelated non-traffic query; should yield low similarity scores and zero false high-confidence matches."
+    }
+  ]
+}

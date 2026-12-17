@@ -1,0 +1,646 @@
+{
+  "executedAt": "2026-12-17T12:13:59.397Z",
+  "corpusSize": 14,
+  "totalQueries": 8,
+  "keywordBaseline": {
+    "status": "executed",
+    "method": "Unicode token Jaccard + query recall blend (non-AI)",
+    "summary": {
+      "avgRecallAt3": 0.4571,
+      "avgMRR": 0.8929
+    },
+    "queryResults": [
+      {
+        "queryId": "q-01",
+        "type": "hindi_monolingual_and_crosslingual",
+        "language": "hi",
+        "query": "आगे सड़क पर बहुत जाम है",
+        "expectedIncidentIds": [
+          "inc-001",
+          "inc-002",
+          "inc-003",
+          "inc-009",
+          "inc-011"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0.7571,
+            "matchedTerms": [
+              "आगे",
+              "सड़क",
+              "बहुत",
+              "जाम"
+            ]
+          },
+          {
+            "incidentId": "inc-005",
+            "language": "hi",
+            "title": "WEH Andheri — Two-Wheeler & Bus Accident",
+            "score": 0.374,
+            "matchedTerms": [
+              "सड़क",
+              "जाम"
+            ]
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0,
+            "matchedTerms": []
+          }
+        ],
+        "recallAt3": 0.2,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-02",
+        "type": "english_paraphrase_and_crosslingual",
+        "language": "en",
+        "query": "There is heavy traffic ahead because of road construction.",
+        "expectedIncidentIds": [
+          "inc-001",
+          "inc-002",
+          "inc-003"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.8125,
+            "matchedTerms": [
+              "heavy",
+              "traffic",
+              "ahead",
+              "because",
+              "road",
+              "construction"
+            ]
+          },
+          {
+            "incidentId": "inc-003",
+            "language": "ta",
+            "title": "Saki Naka — Roadwork Traffic Snarl",
+            "score": 0.3891,
+            "matchedTerms": [
+              "traffic",
+              "road",
+              "construction"
+            ]
+          },
+          {
+            "incidentId": "inc-014",
+            "language": "en",
+            "title": "Eastern Express Highway Vikhroli — Clear Flow After Minor Repair",
+            "score": 0.3846,
+            "matchedTerms": [
+              "traffic",
+              "road",
+              "construction"
+            ]
+          }
+        ],
+        "recallAt3": 0.6667,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-03",
+        "type": "tamil_crosslingual",
+        "language": "ta",
+        "query": "முன்னால் சாலைப் பணிகளால் போக்குவரத்து நெரிசல் உள்ளது",
+        "expectedIncidentIds": [
+          "inc-003",
+          "inc-001",
+          "inc-002"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-003",
+            "language": "ta",
+            "title": "Saki Naka — Roadwork Traffic Snarl",
+            "score": 0.79,
+            "matchedTerms": [
+              "முன்னால்",
+              "சாலைப்",
+              "பணிகளால்",
+              "போக்குவரத்து",
+              "நெரிசல்",
+              "உள்ளது"
+            ]
+          },
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0,
+            "matchedTerms": []
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0,
+            "matchedTerms": []
+          }
+        ],
+        "recallAt3": 0.3333,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-04",
+        "type": "crosslingual_accident_en_to_hi",
+        "language": "en",
+        "query": "vehicle crash collision ambulance blocked lanes",
+        "expectedIncidentIds": [
+          "inc-004",
+          "inc-005"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-004",
+            "language": "en",
+            "title": "Andheri-Kurla Road — Multi-Vehicle Collision",
+            "score": 0.5188,
+            "matchedTerms": [
+              "vehicle",
+              "collision",
+              "blocked",
+              "lanes"
+            ]
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.131,
+            "matchedTerms": [
+              "lanes"
+            ]
+          },
+          {
+            "incidentId": "inc-010",
+            "language": "en",
+            "title": "JJ Flyover — Maintenance Road Closure",
+            "score": 0.1297,
+            "matchedTerms": [
+              "lanes"
+            ]
+          }
+        ],
+        "recallAt3": 0.5,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-05",
+        "type": "crosslingual_waterlogging_hi_to_mr_en_ta",
+        "language": "hi",
+        "query": "बारिश के कारण सड़क पर पानी भर गया है और गाड़ियां बंद पड़ रही हैं",
+        "expectedIncidentIds": [
+          "inc-006",
+          "inc-007",
+          "inc-013"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0.3244,
+            "matchedTerms": [
+              "कारण",
+              "सड़क",
+              "गाड़ियां",
+              "रही"
+            ]
+          },
+          {
+            "incidentId": "inc-005",
+            "language": "hi",
+            "title": "WEH Andheri — Two-Wheeler & Bus Accident",
+            "score": 0.1594,
+            "matchedTerms": [
+              "सड़क",
+              "रही"
+            ]
+          },
+          {
+            "incidentId": "inc-012",
+            "language": "hi",
+            "title": "Bandra Kalanagar — Festival Gathering Slowdown",
+            "score": 0.0794,
+            "matchedTerms": [
+              "कारण"
+            ]
+          }
+        ],
+        "recallAt3": 0,
+        "mrr": 0.25
+      },
+      {
+        "queryId": "q-06",
+        "type": "crosslingual_public_event_en_to_bn_hi",
+        "language": "en",
+        "query": "crowd gathering procession traffic diversion",
+        "expectedIncidentIds": [
+          "inc-008",
+          "inc-012"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-008",
+            "language": "bn",
+            "title": "Dadar TT — Public Procession & Crowd Diversion",
+            "score": 0.4546,
+            "matchedTerms": [
+              "crowd",
+              "procession",
+              "diversion"
+            ]
+          },
+          {
+            "incidentId": "inc-007",
+            "language": "en",
+            "title": "Sion Circle — Flooded Underpass Waterlogging",
+            "score": 0.3061,
+            "matchedTerms": [
+              "procession",
+              "diversion"
+            ]
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.155,
+            "matchedTerms": [
+              "traffic"
+            ]
+          }
+        ],
+        "recallAt3": 0.5,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-07",
+        "type": "paraphrase_road_closure",
+        "language": "en",
+        "query": "flyover shut for repair work vehicles rerouted to surface road",
+        "expectedIncidentIds": [
+          "inc-010"
+        ],
+        "top3": [
+          {
+            "incidentId": "inc-010",
+            "language": "en",
+            "title": "JJ Flyover — Maintenance Road Closure",
+            "score": 0.4045,
+            "matchedTerms": [
+              "flyover",
+              "repair",
+              "surface",
+              "road"
+            ]
+          },
+          {
+            "incidentId": "inc-014",
+            "language": "en",
+            "title": "Eastern Express Highway Vikhroli — Clear Flow After Minor Repair",
+            "score": 0.2946,
+            "matchedTerms": [
+              "repair",
+              "work",
+              "road"
+            ]
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.2023,
+            "matchedTerms": [
+              "flyover",
+              "road"
+            ]
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-08",
+        "type": "negative_unrelated",
+        "language": "en",
+        "query": "best restaurant for south indian dosa and filter coffee",
+        "expectedIncidentIds": [],
+        "top3": [
+          {
+            "incidentId": "inc-010",
+            "language": "en",
+            "title": "JJ Flyover — Maintenance Road Closure",
+            "score": 0.1125,
+            "matchedTerms": [
+              "south"
+            ]
+          },
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0,
+            "matchedTerms": []
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0,
+            "matchedTerms": []
+          }
+        ],
+        "recallAt3": null,
+        "mrr": null
+      }
+    ]
+  },
+  "param2Embedding": {
+    "status": "executed",
+    "model": "param2-embedding",
+    "dimensions": 2048,
+    "summary": {
+      "avgRecallAt3": 0.8952,
+      "avgMRR": 1
+    },
+    "queryResults": [
+      {
+        "queryId": "q-01",
+        "type": "hindi_monolingual_and_crosslingual",
+        "language": "hi",
+        "query": "आगे सड़क पर बहुत जाम है",
+        "expectedIncidentIds": [
+          "inc-001",
+          "inc-002",
+          "inc-003",
+          "inc-009",
+          "inc-011"
+        ],
+        "latencyMs": 4396,
+        "top3": [
+          {
+            "incidentId": "inc-003",
+            "language": "ta",
+            "title": "Saki Naka — Roadwork Traffic Snarl",
+            "score": 0.7687
+          },
+          {
+            "incidentId": "inc-009",
+            "language": "te",
+            "title": "Mahim Causeway — Evening Peak Gridlock",
+            "score": 0.7431
+          },
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0.7342
+          }
+        ],
+        "recallAt3": 0.6,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-02",
+        "type": "english_paraphrase_and_crosslingual",
+        "language": "en",
+        "query": "There is heavy traffic ahead because of road construction.",
+        "expectedIncidentIds": [
+          "inc-001",
+          "inc-002",
+          "inc-003"
+        ],
+        "latencyMs": 9026,
+        "top3": [
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.8153
+          },
+          {
+            "incidentId": "inc-003",
+            "language": "ta",
+            "title": "Saki Naka — Roadwork Traffic Snarl",
+            "score": 0.8072
+          },
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0.789
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-03",
+        "type": "tamil_crosslingual",
+        "language": "ta",
+        "query": "முன்னால் சாலைப் பணிகளால் போக்குவரத்து நெரிசல் உள்ளது",
+        "expectedIncidentIds": [
+          "inc-003",
+          "inc-001",
+          "inc-002"
+        ],
+        "latencyMs": 8566,
+        "top3": [
+          {
+            "incidentId": "inc-003",
+            "language": "ta",
+            "title": "Saki Naka — Roadwork Traffic Snarl",
+            "score": 0.8299
+          },
+          {
+            "incidentId": "inc-009",
+            "language": "te",
+            "title": "Mahim Causeway — Evening Peak Gridlock",
+            "score": 0.776
+          },
+          {
+            "incidentId": "inc-001",
+            "language": "hi",
+            "title": "JVLR West — Road Construction Bottleneck",
+            "score": 0.7671
+          }
+        ],
+        "recallAt3": 0.6667,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-04",
+        "type": "crosslingual_accident_en_to_hi",
+        "language": "en",
+        "query": "vehicle crash collision ambulance blocked lanes",
+        "expectedIncidentIds": [
+          "inc-004",
+          "inc-005"
+        ],
+        "latencyMs": 4296,
+        "top3": [
+          {
+            "incidentId": "inc-004",
+            "language": "en",
+            "title": "Andheri-Kurla Road — Multi-Vehicle Collision",
+            "score": 0.7738
+          },
+          {
+            "incidentId": "inc-005",
+            "language": "hi",
+            "title": "WEH Andheri — Two-Wheeler & Bus Accident",
+            "score": 0.7417
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.6834
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-05",
+        "type": "crosslingual_waterlogging_hi_to_mr_en_ta",
+        "language": "hi",
+        "query": "बारिश के कारण सड़क पर पानी भर गया है और गाड़ियां बंद पड़ रही हैं",
+        "expectedIncidentIds": [
+          "inc-006",
+          "inc-007",
+          "inc-013"
+        ],
+        "latencyMs": 3211,
+        "top3": [
+          {
+            "incidentId": "inc-006",
+            "language": "mr",
+            "title": "LBS Marg Kurla — Severe Monsoon Waterlogging",
+            "score": 0.806
+          },
+          {
+            "incidentId": "inc-013",
+            "language": "ta",
+            "title": "Saki Vihar Road — Broken Water Main Flooding",
+            "score": 0.7704
+          },
+          {
+            "incidentId": "inc-007",
+            "language": "en",
+            "title": "Sion Circle — Flooded Underpass Waterlogging",
+            "score": 0.7658
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-06",
+        "type": "crosslingual_public_event_en_to_bn_hi",
+        "language": "en",
+        "query": "crowd gathering procession traffic diversion",
+        "expectedIncidentIds": [
+          "inc-008",
+          "inc-012"
+        ],
+        "latencyMs": 3022,
+        "top3": [
+          {
+            "incidentId": "inc-008",
+            "language": "bn",
+            "title": "Dadar TT — Public Procession & Crowd Diversion",
+            "score": 0.7923
+          },
+          {
+            "incidentId": "inc-012",
+            "language": "hi",
+            "title": "Bandra Kalanagar — Festival Gathering Slowdown",
+            "score": 0.7235
+          },
+          {
+            "incidentId": "inc-009",
+            "language": "te",
+            "title": "Mahim Causeway — Evening Peak Gridlock",
+            "score": 0.6812
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-07",
+        "type": "paraphrase_road_closure",
+        "language": "en",
+        "query": "flyover shut for repair work vehicles rerouted to surface road",
+        "expectedIncidentIds": [
+          "inc-010"
+        ],
+        "latencyMs": 3057,
+        "top3": [
+          {
+            "incidentId": "inc-010",
+            "language": "en",
+            "title": "JJ Flyover — Maintenance Road Closure",
+            "score": 0.8161
+          },
+          {
+            "incidentId": "inc-013",
+            "language": "ta",
+            "title": "Saki Vihar Road — Broken Water Main Flooding",
+            "score": 0.716
+          },
+          {
+            "incidentId": "inc-002",
+            "language": "en",
+            "title": "WEH Santacruz — Construction Lane Narrowing",
+            "score": 0.6938
+          }
+        ],
+        "recallAt3": 1,
+        "mrr": 1
+      },
+      {
+        "queryId": "q-08",
+        "type": "negative_unrelated",
+        "language": "en",
+        "query": "best restaurant for south indian dosa and filter coffee",
+        "expectedIncidentIds": [],
+        "latencyMs": 12650,
+        "top3": [
+          {
+            "incidentId": "inc-012",
+            "language": "hi",
+            "title": "Bandra Kalanagar — Festival Gathering Slowdown",
+            "score": 0.4506
+          },
+          {
+            "incidentId": "inc-008",
+            "language": "bn",
+            "title": "Dadar TT — Public Procession & Crowd Diversion",
+            "score": 0.4444
+          },
+          {
+            "incidentId": "inc-009",
+            "language": "te",
+            "title": "Mahim Causeway — Evening Peak Gridlock",
+            "score": 0.4346
+          }
+        ],
+        "recallAt3": null,
+        "mrr": null
+      }
+    ]
+  }
+}
